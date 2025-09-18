@@ -1,0 +1,10 @@
+1) Always create a calendar table.
+2) Now set up the background and then start building visuals.
+3) Now create measures for YTD, PYTD, MTD, YOY, and for sales difference.
+4) Now for the sales difference, if the difference is +ve, it should show green color, and if the difference is -ve, it should be in -ve. For this, we will 1st create a measure sales diff color = IF([Sales Difference]>0, Green, Red), and then go to format visuals and click on conditional formatting and apply
+5) For MTD, we have to create one more measure called MTD KPI, and concatenate it as MTD Total Sales, and then the MTD measure.
+6) Now create measures for YTD average price, MTD average price, YOY Growth in average price, difference between YTD average price and PYTD average price.
+7) Similarly, we have to create an average price color measure, and then we have to apply it using conditional formatting.
+8) Now we have to create YTD Cars Sold, MTD Cars Sold, YOY Growth in Cars Sold, Difference between cars sold and PYTD Cars Sold.
+9) Now, charts, in the YTD Sales Weekly Trend, we want to highlight the highest point, so for that, we have to write a calculation using a DAX formula as Max Point On Area Chart. For that 1st, create a new measure as Total Sales.
+10) 
